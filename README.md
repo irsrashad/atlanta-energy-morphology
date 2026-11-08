@@ -67,6 +67,8 @@ Run the notebooks in order:
    `data/interim/socioeconomic_tract.csv` and `data/interim/socioeconomic_codebook.csv`.
 2. `notebooks/02_tract_preparation.ipynb` builds the tract master. It reads those two files, so it
    cannot run before notebook 01.
+3. `notebooks/03_zip_to_tract_comparison.ipynb` walks through the ZIP-to-tract comparison. It reads the raw
+   inputs and runs the functions in `src/zip_to_tract.py`; it does not depend on notebooks 01 and 02.
 
 Raw inputs added for the tract notebook (both gitignored): `data/raw/vectors/tiger_tracts_2010_georgia.gpkg`
 (TIGER/Line 2010 Georgia census tracts, 1,969, exported from ArcGIS Pro, TIGER fields only) and
@@ -101,7 +103,8 @@ data/            # gitignored, except the master tables and data dictionaries
 ├── raw/         # inputs, never modified (vectors/, rasters/, tables/)
 ├── interim/     # CRS-standardised layers, base and joined ZIP and tract tables, codebook
 └── processed/   # final outputs (ZIP and tract master tables, data dictionaries)
-notebooks/       # 01_data_preparation.ipynb (ZIP), 02_tract_preparation.ipynb (tract)
+notebooks/       # 01_data_preparation.ipynb (ZIP), 02_tract_preparation.ipynb (tract),
+                 # 03_zip_to_tract_comparison.ipynb (ZIP-to-tract comparison walkthrough)
 scripts/         # make_workflow_diagrams.py (workflow figures)
 figures/         # workflow diagrams (ZIP and tract), NLCD maps, bundled Montserrat fonts
 docs/            # project background and ArcGIS methodology
