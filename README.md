@@ -23,8 +23,7 @@ consistent when aggregated from ZIP Code to Census Tract level.
 - **Tract-level data preparation: done.** [`notebooks/02_tract_preparation.ipynb`](notebooks/02_tract_preparation.ipynb)
   builds the 174-tract master table with the same sections, sources and aggregation methods as
   notebook 01, so the two tables are directly comparable.
-- **Pending:** road density (TIGER 2012 primary and secondary roads) and the ZIP ↔ tract
-  cross-scale comparison of the energy model.
+- **Dropped from scope:** road density (TIGER 2012 primary and secondary roads).
 
 ## Workflow
 
