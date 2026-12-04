@@ -102,7 +102,7 @@ ZIP_DATASETS = [
      "slide_source": "Air quality (EPA model)", "slide_detail": "12 km grid, July 2010",
      "slide_join": "July mean per 12 km grid square\n→ area-weighted average (no interpolation)",
      "slide_out": "14 pollutant averages"},
-    {"name": "Building footprints", "group": "One-to-one point assignment",
+    {"name": "Building footprints", "group": "Point-based spatial join",
      "source": "Microsoft US Building Footprints, 2018–2020", "native": "3.98 million polygons",
      "preprocessing": "Footprint area; representative point",
      "join": "Point in polygon (1.85 million assigned)",
